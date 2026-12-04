@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторная работа № 4. Список для чтения</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Список для чтения</h1>
+
+    <!-- Область сообщений (ошибки, предупреждения, пустой список) -->
+    <p id="message" class="message"></p>
+
+    <!-- Форма добавления записи -->
+    <div class="input-area">
+      <input type="text" id="title-input" class="text-input" placeholder="Название записи...">
+      <button id="add-btn" class="btn btn-primary">Добавить</button>
+    </div>
+
+    <!-- Фильтры -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Все</button>
+      <button class="filter-btn" data-filter="unread">К прочтению</button>
+      <button class="filter-btn" data-filter="read">Прочитано</button>
+    </div>
+
+    <!-- Список записей -->
+    <ul id="records-list" class="records-list"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
